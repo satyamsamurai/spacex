@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpaceX Portfolio | Interview Assignment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">SPACE<span>X</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#timeline">Timeline</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+        </ul>
+        <button class="mobile-menu-btn" aria-label="Toggle Menu">☰</button>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-text">
+                <h1 class="fade-in">Beyond the <br>Stars</h1>
+                <p class="fade-in-delayed">Exploring the unknown, one mission at a time. Join our journey through the cosmos.</p>
+                <a href="#" class="cta-btn fade-in-delayed">Explore Now</a>
+            </div>
+            <div class="hero-visual">
+                <div class="astronaut-wrapper">
+                    <!-- Specific Astronaut Image Added Here -->
+                    <img src="https://ichef.bbci.co.uk/images/ic/480xn/p0kvr35x.png" alt="Floating Astronaut" class="astronaut-img">
+                    <div class="orbit-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="timeline" class="timeline-section">
+        <div class="container">
+            <h2 class="section-title">Mission Timeline</h2>
+            <div class="slider-wrapper">
+                <div class="slider-track" id="sliderTrack">
+                    <div class="slide">
+                        <h3>2018</h3>
+                        <p>Foundation of the Intergalactic Initiative.</p>
+                    </div>
+                    <div class="slide">
+                        <h3>2020</h3>
+                        <p>First unmanned rover landing on Mars' polar caps.</p>
+                    </div>
+                    <div class="slide">
+                        <h3>2022</h3>
+                        <p>The "Luna-1" orbital station becomes operational.</p>
+                    </div>
+                    <div class="slide">
+                        <h3>2024</h3>
+                        <p>Inaugural commercial flight to the Asteroid Belt.</p>
+                    </div>
+                    <div class="slide">
+                        <h3>2026</h3>
+                        <p>Establishing the first self-sustaining colony.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="controls">
+                <input type="range" min="0" max="4" value="0" id="timelineSlider" class="timeline-range">
+                <div class="range-labels">
+                    <span>2018</span>
+                    <span>2020</span>
+                    <span>2022</span>
+                    <span>2024</span>
+                    <span>2026</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Visual Discoveries</h2>
+            <div class="grid">
+                <div class="card tilt-card">
+                    <div class="card-img-container">
+                        <img src="https://thumbs.dreamstime.com/b/astronaut-sitting-moon-shopping-bags-humorous-consumerism-concept-relaxed-space-lifestyle-scene-astronaut-full-space-448367098.jpg" alt="Gallery 1" class="gallery-img">
+                    </div>
+                    <div class="card-info">
+                        <h4>Lunar Shopping</h4>
+                        <p>A relaxed space lifestyle scene.</p>
+                    </div>
+                </div>
+                <div class="card tilt-card">
+                    <div class="card-img-container">
+                        <img src="https://www.shutterstock.com/image-photo/bold-portrait-photo-upper-body-600nw-2627228077.jpg" alt="Gallery 2" class="gallery-img">
+                    </div>
+                    <div class="card-info">
+                        <h4>Bold Portrait</h4>
+                        <p>Upper body suit details.</p>
+                    </div>
+                </div>
+                <div class="card tilt-card">
+                    <div class="card-img-container">
+                        <img src="https://www.nasa.gov/wp-content/uploads/2023/10/iss070-s-002.jpg?w=1024" alt="Gallery 3" class="gallery-img">
+                    </div>
+                    <div class="card-info">
+                        <h4>ISS Station</h4>
+                        <p>Official NASA orbital imagery.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 SpaceX Assignment. Built with Vanilla JS.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
